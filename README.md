@@ -35,9 +35,18 @@ Setup checks all of this and, for anything missing, writes the request to send y
 /plugin install command-centre@command-centre
 ```
 
-**claude.ai chat only:** download `dist/command-centre-skill.zip` from Releases and upload it in Customize, Skills. Chat can build the page and refresh on request, but scheduled refreshes need Cowork.
+**claude.ai chat, skill only:** download [`dist/command-centre-skill.zip`](dist/command-centre-skill.zip) and upload it in Customize, Skills. It has the same setup flow as the plugin.
 
 Then say **Set up my Command Centre** or run `/cc-setup`. It takes about 15 minutes.
+
+## The skill
+
+The whole behaviour lives in one skill: [SKILL.md](plugins/command-centre/skills/command-centre/SKILL.md). It loads the setup interview, the refresh prompt, the data contract and the connector adapters from the folders beside it:
+
+- [references/](plugins/command-centre/skills/command-centre/references): contract, capabilities, triage and interview rules
+- [adapters/](plugins/command-centre/skills/command-centre/adapters): Microsoft 365, Google Workspace, Slack, Jira
+- [prompts/](plugins/command-centre/skills/command-centre/prompts): refresh and page publish
+- [assets/template.html](plugins/command-centre/skills/command-centre/assets/template.html): the page
 
 ## Commands
 
