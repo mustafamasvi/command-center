@@ -1,0 +1,12 @@
+{
+  "name": "command-centre",
+  "owner": { "name": "Mustafa Masvi" },
+  "plugins": [
+    {
+      "name": "command-centre",
+      "source": "./plugins/command-centre",
+      "description": "Your own Daily Command Centre built from your connected mail, calendar, chat and tasks.",
+      "version": "1.0.0"
+    }
+  ]
+}

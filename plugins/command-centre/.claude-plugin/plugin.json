@@ -1,0 +1,9 @@
+{
+  "name": "command-centre",
+  "version": "1.0.0",
+  "description": "Your own Daily Command Centre: a private page Claude rebuilds every working day from your mail, calendar, chat and tasks, with follow-ups, email triage, meeting debriefs and weekly wins. Works with Microsoft 365, Google Workspace, Slack and Jira connectors.",
+  "author": { "name": "Mustafa Masvi" },
+  "homepage": "https://github.com/mustafamasvi/command-center",
+  "license": "MIT",
+  "keywords": ["productivity", "email triage", "follow-ups", "meetings", "dashboard", "microsoft 365", "google workspace"]
+}
