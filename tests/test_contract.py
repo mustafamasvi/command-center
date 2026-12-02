@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parent.parent / "plugins/command-centre/skills/command-centre"
+SKILL = Path(__file__).resolve().parent.parent / "skills/command-centre"
 PAGE_ONLY = {"new_items", "close_ids", "not_granted", "generated_ist"}
 
 
@@ -30,8 +30,8 @@ class ContractTest(unittest.TestCase):
         self.assertEqual(missing, [], "page reads or writes fields missing from contract.md")
 
     def test_version_matches_everywhere(self):
-        root = SKILL.parent.parent.parent.parent
-        plugin = re.search(r'"version":\s*"([^"]+)"', (root / "plugins/command-centre/.claude-plugin/plugin.json").read_text())[1]
+        root = SKILL.parent.parent
+        plugin = re.search(r'"version":\s*"([^"]+)"', (root / ".claude-plugin/plugin.json").read_text())[1]
         market = re.search(r'"version":\s*"([^"]+)"', (root / ".claude-plugin/marketplace.json").read_text())[1]
         meta = re.search(r'cc-template-version"\s+content="([^"]+)"', (SKILL / "assets/template.html").read_text())[1]
         self.assertEqual({plugin, market, meta}, {plugin})

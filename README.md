@@ -41,12 +41,12 @@ Then say **Set up my Command Centre** or run `/cc-setup`. It takes about 15 minu
 
 ## The skill
 
-The whole behaviour lives in one skill: [SKILL.md](plugins/command-centre/skills/command-centre/SKILL.md). It loads the setup interview, the refresh prompt, the data contract and the connector adapters from the folders beside it:
+The whole behaviour lives in one skill: [SKILL.md](skills/command-centre/SKILL.md). It loads the setup interview, the refresh prompt, the data contract and the connector adapters from the folders beside it:
 
-- [references/](plugins/command-centre/skills/command-centre/references): contract, capabilities, triage and interview rules
-- [adapters/](plugins/command-centre/skills/command-centre/adapters): Microsoft 365, Google Workspace, Slack, Jira
-- [prompts/](plugins/command-centre/skills/command-centre/prompts): refresh and page publish
-- [assets/template.html](plugins/command-centre/skills/command-centre/assets/template.html): the page
+- [references/](skills/command-centre/references): contract, capabilities, triage and interview rules
+- [adapters/](skills/command-centre/adapters): Microsoft 365, Google Workspace, Slack, Jira
+- [prompts/](skills/command-centre/prompts): refresh and page publish
+- [assets/template.html](skills/command-centre/assets/template.html): the page
 
 ## Commands
 
@@ -66,7 +66,7 @@ The whole behaviour lives in one skill: [SKILL.md](plugins/command-centre/skills
 | Slack | Community |
 | Jira | Community |
 
-Add your own: see `plugins/command-centre/skills/command-centre/adapters/ADAPTER_SPEC.md`.
+Add your own: see `skills/command-centre/adapters/ADAPTER_SPEC.md`.
 
 ## Privacy
 

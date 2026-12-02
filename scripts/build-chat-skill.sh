@@ -4,5 +4,5 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p dist
 rm -f dist/command-centre-skill.zip
-(cd plugins/command-centre/skills && zip -qr ../../../dist/command-centre-skill.zip command-centre)
+(cd skills && zip -qr ../dist/command-centre-skill.zip command-centre)
 echo "dist/command-centre-skill.zip"
