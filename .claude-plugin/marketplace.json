@@ -1,5 +1,6 @@
 {
   "name": "command-centre",
+  "description": "Command Centre: a private daily page Claude builds from your mail, calendar, chat and tasks.",
   "owner": { "name": "Mustafa Masvi" },
   "plugins": [
     {
